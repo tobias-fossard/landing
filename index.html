@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rien — L'abonnement qui ne fait rien</title>
+  <meta name="description" content="Rien, le premier abonnement qui ne fait rien. Projet étudiant, startup fictive.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Applique le thème avant l'affichage pour éviter un flash
+    document.documentElement.classList.add("js");
+    const saved = localStorage.getItem("theme");
+    const prefersDark = matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) document.documentElement.dataset.theme = "dark";
+  </script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Menu -->
+  <header class="navbar">
+    <div class="container">
+      <a class="navbar-logo" href="#">Rien</a>
+      <nav class="navbar-links" aria-label="Menu">
+        <a href="#concept">Concept</a>
+        <a href="#etapes">Étapes</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#questions">Questions</a>
+      </nav>
+      <a class="btn btn-primary" href="#inscription">S'inscrire</a>
+      <button class="theme-toggle" type="button" aria-label="Basculer le mode sombre">🌙</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bannière -->
+    <div class="banner">
+      <div class="container">
+        <h1 aria-label="Rien">Rien</h1>
+        <h2>Le premier abonnement qui ne fait rien, et qui le fait bien.</h2>
+        <div class="banner-actions">
+          <a class="btn btn-primary" href="#inscription">Ne rien recevoir</a>
+          <a class="btn btn-secondary" href="#tarifs">Voir les tarifs</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+
+      <!-- Concept : grille de cartes -->
+      <section class="section reveal" id="concept">
+        <h2 class="section-title">Concept</h2>
+        <p class="section-intro">Toutes vos applis veulent votre attention. La nôtre n'en a pas l'usage.</p>
+        <div class="cards">
+          <div class="card">
+            <img src="images/notification.svg" alt="Un téléphone à l'écran vide">
+            <h3>Zéro notification</h3>
+            <p>Votre téléphone ne vibrera jamais à cause de nous.</p>
+          </div>
+          <div class="card">
+            <img src="images/page.svg" alt="Une page blanche">
+            <h3>Aucun contenu</h3>
+            <p>Vous êtes toujours à jour : il n'y a rien à rattraper.</p>
+          </div>
+          <div class="card">
+            <img src="images/graphique.svg" alt="Un graphique parfaitement plat">
+            <h3>Des résultats stables</h3>
+            <p>Notre courbe est plate depuis le premier jour.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Étapes -->
+      <section class="section reveal" id="etapes">
+        <h2 class="section-title">Comment ça marche</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-n" aria-hidden="true">1</span>
+            <div><h3>Vous vous inscrivez</h3><p>C'est la partie la plus fatigante. Elle prend une minute.</p></div>
+          </li>
+          <li class="step">
+            <span class="step-n" aria-hidden="true">2</span>
+            <div><h3>Il ne se passe rien</h3><p>Pas de mail de bienvenue, pas de tutoriel, pas de mise à jour.</p></div>
+          </li>
+          <li class="step">
+            <span class="step-n" aria-hidden="true">3</span>
+            <div><h3>Vous retournez à votre journée</h3><p>Sortez, dormez, appelez quelqu'un. On ne vous retient pas.</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Tarifs -->
+      <section class="section reveal" id="tarifs">
+        <h2 class="section-title">Tarifs</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Rien</h3>
+            <p class="plan-price">0 € <small>/ mois</small></p>
+            <ul><li>Rien</li><li>Accès illimité à rien</li><li>Sans engagement</li></ul>
+            <a class="btn btn-secondary" href="#inscription">Choisir Rien</a>
+          </div>
+          <div class="plan plan-featured">
+            <h3>Rien Plus</h3>
+            <p class="plan-price">9 € <small>/ mois</small></p>
+            <ul><li>La même chose que Rien</li><li>Mais vous payez</li><li>Un sentiment de supériorité</li></ul>
+            <a class="btn btn-primary" href="#inscription">Choisir Rien Plus</a>
+          </div>
+          <div class="plan">
+            <h3>Rien Pro</h3>
+            <p class="plan-price">49 € <small>/ mois</small></p>
+            <ul><li>Rien, pour toute l'équipe</li><li>Réunions sans ordre du jour</li><li>Une facture, pour la compta</li></ul>
+            <a class="btn btn-secondary" href="#inscription">Choisir Rien Pro</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Questions -->
+      <section class="section reveal" id="questions">
+        <h2 class="section-title">Questions fréquentes</h2>
+        <div class="faq">
+          <details open><summary>Que fait Rien, exactement ?</summary><p>Rien.</p></details>
+          <details><summary>Et si je ne suis pas satisfait ?</summary><p>Nous vous rendons exactement ce que nous vous avons apporté.</p></details>
+          <details><summary>Quelle différence entre Rien et Rien Plus ?</summary><p>9 € par mois.</p></details>
+          <details><summary>Comment me désabonner ?</summary><p>Ne faites rien. Vous verrez, c'est pareil.</p></details>
+        </div>
+      </section>
+
+      <!-- Inscription : Typeform -->
+      <section class="section reveal" id="inscription">
+        <h2 class="section-title">Inscription</h2>
+        <p class="section-intro">Laissez-nous votre adresse. Nous n'en ferons rien.</p>
+        <div class="founder">
+          <div class="avatar" aria-hidden="true">TF</div>
+          <p>Tobias Fossard<span>Fondateur de Rien</span></p>
+        </div>
+
+        <!-- Formulaire Typeform (code d'intégration officiel) -->
+        <div class="typeform" data-tf-widget="YfpiydTw" data-tf-iframe-props="title=Inscription Rien" data-tf-medium="snippet"></div>
+        <script src="https://embed.typeform.com/next/embed.js"></script>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Bas de page">
+        <a href="#concept">Concept</a>
+        <a href="#etapes">Étapes</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#questions">Questions</a>
+      </nav>
+      <p>Projet étudiant : Rien est une startup fictive, rien n'est à vendre.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
