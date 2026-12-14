@@ -1,0 +1,5 @@
+.typeform {
+  height: 480px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}

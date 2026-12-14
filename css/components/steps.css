@@ -1,0 +1,7 @@
+.steps { list-style: none; }
+.step { display: flex; gap: 24px; padding: 20px 0; border-top: 1px solid var(--border); }
+.step:first-child { border-top: none; padding-top: 0; }
+.step:last-child { padding-bottom: 0; }
+.step-n { flex: 0 0 48px; font-family: var(--serif); font-style: italic; font-size: 42px; line-height: 1; }
+.step h3 { font-size: 21px; font-weight: 500; }
+.step p { color: var(--muted); font-size: 15px; }

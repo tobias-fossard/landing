@@ -1,0 +1,17 @@
+.faq details { border-top: 1px solid var(--border); }
+.faq details:first-child { border-top: none; }
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.3;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--muted); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { max-width: 620px; padding-bottom: 18px; color: var(--muted); font-size: 15px; }

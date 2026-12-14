@@ -1,0 +1,19 @@
+/* Grille de cartes en flexbox */
+.cards { display: flex; flex-wrap: wrap; gap: 14px; }
+.card {
+  flex: 1 1 200px;
+  padding: 14px 14px 20px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.card img { display: block; width: 100%; border-radius: 10px; margin-bottom: 16px; }
+.card h3 { font-size: 21px; font-weight: 500; line-height: 1.25; }
+.card p { margin-top: 6px; font-size: 14px; color: var(--muted); }
+[data-theme="dark"] .card img { filter: invert(.88) hue-rotate(180deg); }
+
+/* Petits écrans : une carte par ligne */
+@media (max-width: 760px) {
+  .card { flex-basis: 100%; }
+  .card img { height: 220px; object-fit: contain; background: #efedea; }
+}
