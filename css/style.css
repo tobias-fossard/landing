@@ -1,0 +1,65 @@
+/* Polices Google */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600&display=swap");
+
+/* Composants : un fichier par composant */
+@import url("components/container.css");
+@import url("components/navbar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/section.css");
+@import url("components/card.css");
+@import url("components/steps.css");
+@import url("components/pricing.css");
+@import url("components/faq.css");
+@import url("components/avatar.css");
+@import url("components/form.css");
+@import url("components/footer.css");
+
+/* Couleurs et polices (les mêmes que la page de profil) */
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --text: #1c1917;
+  --muted: #6b6560;
+  --border: #e7e5e4;
+  --accent: #1c1917;
+  --accent-hover: #44403c;
+  --on-accent: #ffffff;
+  --radius: 16px;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+}
+[data-theme="dark"] {
+  --bg: #121110;
+  --surface: #1c1b19;
+  --text: #f5f5f4;
+  --muted: #a8a29e;
+  --border: #2e2c29;
+  --accent: #f5f5f4;
+  --accent-hover: #d6d3d1;
+  --on-accent: #121110;
+}
+
+/* Règles générales */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+/* Apparition au scroll (seulement si JavaScript est actif) */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
